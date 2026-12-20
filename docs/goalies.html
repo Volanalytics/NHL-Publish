@@ -20,7 +20,703 @@ table{width:100%;border-collapse:collapse;min-width:720px}th,td{padding:9px;bord
 .context{display:flex;gap:24px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid #263552}
 @media(max-width:760px){body{font-size:13px}header{padding:14px 12px}header h1{font-size:21px;margin:0 0 10px}main{padding:12px 8px}.card{padding:12px;margin:10px 0;border-radius:9px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:10px}.metric b{font-size:18px}.twocol{grid-template-columns:1fr}.mini{grid-template-columns:repeat(2,minmax(0,1fr))}.context{gap:10px 18px}table{font-size:12px}th,td{padding:7px}}
 </style></head>
-        <body><header><h1>Goalies</h1><nav><a href="index.html">NHL V2 Dashboard</a> <a href="games.html">Games</a> <a href="players.html">Players</a> <a href="form.html">Form</a> <a href="goalies.html">Goalies</a> <a href="ev.html">EV</a> <a href="analysis.html">Daily Analysis</a> <a href="betting.html">Betting Guide</a> <a href="tracking.html">Tracking</a></nav></header>
-        <main><div class='card'><h2>Goalie Projection Windows</h2>
-        <p class='warn'><b>Blocked:</b> incomplete exact-run goalie window data for pregame-20261219T213004Z-047bf0b0 / 2026-12-19.
-        Found 144 rows; expected 108.</p></div></main></body></html>
+        <body><header><h1>Goalies</h1><nav><a href="analysis.html">Daily Analysis</a> <a href="goalies.html">Goalies</a> <a href="tracking.html">Tracking</a></nav></header>
+        <main><style>
+    .gw-lead{color:#9fb0c9}.gw-card{background:#121d30;border:1px solid #293955;border-radius:14px;padding:18px;margin:18px 0}
+    .gw-head{display:flex;justify-content:space-between;align-items:center}.gw-head h2{margin:0 0 5px}.gw-head p,.gw-source{color:#9fb0c9}
+    .gw-status{font-weight:bold;padding:7px 11px;border-radius:999px;border:1px solid}.gw-confirmed{color:#7ee2a8}.gw-projected{color:#ffd479}.gw-unavail{color:#ff9b9b}
+    .gw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.gw-col{background:#0e1829;border:1px solid #263854;border-radius:11px;padding:12px}
+    .gw-col h3{margin:0 0 10px}.gw-prod{border-color:#59769f}.gw-sub{border-top:1px solid #263854;padding:10px 0}.gw-sub:first-of-type{border-top:0}
+    .gw-subhead{font-weight:bold}.gw-subhead span{float:right;color:#9fb0c9;font-weight:normal}.gw-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+    .gw-metrics div,.gw-prodmetric{background:#111f34;padding:8px;border-radius:8px}.gw-metrics b,.gw-prodmetric b{display:block;font-size:17px}
+    .gw-metrics span,.gw-prodmetric span,.gw-inputs,.gw-muted{font-size:12px;color:#9fb0c9}.gw-inputs{margin-top:7px}
+    .gw-cap{font-size:9px;color:#ffd479;border:1px solid #8d743d;border-radius:4px;padding:2px 3px;white-space:nowrap}
+    .gw-source{font-size:12px;margin-top:12px}.gw-sub.gw-unavailable{color:#ff9b9b}
+    @media(max-width:1000px){.gw-grid{grid-template-columns:1fr 1fr}}
+    </style><div class="card"><h1>Goalie Projection Windows</h1>
+      <p class="gw-lead">Run pregame-20261219T213004Z-047bf0b0 · Slate 2026-12-19 · 18 goalie slots. PROD is canonical.
+      L82/L20/L10 independently use up-to-N prior starts for ALL and today's venue. SA/Saves/GA are historical inputs, not box-score projections.</p></div><section class="gw-card"><div class="gw-head"><div><h2>Michael DiPietro</h2>
+          <p>BOS · BOS @ NJD</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=9 starts</span></div>
+      <div class="gw-metrics"><div><b>91.98%</b><span>Raw SV%</span></div>
+      <div><b>91.29%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 262 · Saves 241 · GA 21</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.84%</b><span>Raw SV%</span></div>
+      <div><b>90.87%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 147 · Saves 135 · GA 12</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=9 starts</span></div>
+      <div class="gw-metrics"><div><b>91.98%</b><span>Raw SV%</span></div>
+      <div><b>91.29%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 262 · Saves 241 · GA 21</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.84%</b><span>Raw SV%</span></div>
+      <div><b>90.87%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 147 · Saves 135 · GA 12</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=9 starts</span></div>
+      <div class="gw-metrics"><div><b>91.98%</b><span>Raw SV%</span></div>
+      <div><b>91.29%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 262 · Saves 241 · GA 21</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.84%</b><span>Raw SV%</span></div>
+      <div><b>90.87%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 147 · Saves 135 · GA 12</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.11%</b><span>Raw SV%</span></div>
+      <div><b>90.41%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 135 · Saves 123 · GA 12</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.84%</b><span>Raw SV%</span></div>
+      <div><b>90.87%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 147 · Saves 135 · GA 12</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 1
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Jake Allen</h2>
+          <p>NJD · BOS @ NJD</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.956</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=48 starts</span></div>
+      <div class="gw-metrics"><div><b>89.95%</b><span>Raw SV%</span></div>
+      <div><b>89.91%</b><span>Regressed SV%</span></div>
+      <div><b>0.956</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1333 · Saves 1199 · GA 134</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=24 starts</span></div>
+      <div class="gw-metrics"><div><b>90.05%</b><span>Raw SV%</span></div>
+      <div><b>89.97%</b><span>Regressed SV%</span></div>
+      <div><b>0.951</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 643 · Saves 579 · GA 64</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.65%</b><span>Raw SV%</span></div>
+      <div><b>88.77%</b><span>Regressed SV%</span></div>
+      <div><b>1.064</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 564 · Saves 500 · GA 64</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.82%</b><span>Raw SV%</span></div>
+      <div><b>89.76%</b><span>Regressed SV%</span></div>
+      <div><b>0.971</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 550 · Saves 494 · GA 56</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.32%</b><span>Raw SV%</span></div>
+      <div><b>88.62%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 274 · Saves 242 · GA 32</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.78%</b><span>Raw SV%</span></div>
+      <div><b>89.69%</b><span>Regressed SV%</span></div>
+      <div><b>0.977</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 274 · Saves 246 · GA 28</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.66%</b><span>Raw SV%</span></div>
+      <div><b>88.37%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 154 · Saves 135 · GA 19</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>89.84%</b><span>Raw SV%</span></div>
+      <div><b>89.67%</b><span>Regressed SV%</span></div>
+      <div><b>0.979</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 128 · Saves 115 · GA 13</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Devin Cooley</h2>
+          <p>CGY · CGY @ FLA</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=42 starts</span></div>
+      <div class="gw-metrics"><div><b>90.62%</b><span>Raw SV%</span></div>
+      <div><b>90.53%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1215 · Saves 1101 · GA 114</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=23 starts</span></div>
+      <div class="gw-metrics"><div><b>89.95%</b><span>Raw SV%</span></div>
+      <div><b>89.88%</b><span>Regressed SV%</span></div>
+      <div><b>0.959</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 617 · Saves 555 · GA 62</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.58%</b><span>Raw SV%</span></div>
+      <div><b>89.56%</b><span>Regressed SV%</span></div>
+      <div><b>0.989</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 576 · Saves 516 · GA 60</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.43%</b><span>Raw SV%</span></div>
+      <div><b>89.44%</b><span>Regressed SV%</span></div>
+      <div><b>1.001</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 530 · Saves 474 · GA 56</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.56%</b><span>Raw SV%</span></div>
+      <div><b>88.80%</b><span>Regressed SV%</span></div>
+      <div><b>1.062</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 271 · Saves 240 · GA 31</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.21%</b><span>Raw SV%</span></div>
+      <div><b>89.27%</b><span>Regressed SV%</span></div>
+      <div><b>1.017</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 278 · Saves 248 · GA 30</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.14%</b><span>Raw SV%</span></div>
+      <div><b>88.10%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 140 · Saves 122 · GA 18</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.00%</b><span>Raw SV%</span></div>
+      <div><b>89.79%</b><span>Regressed SV%</span></div>
+      <div><b>0.968</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 160 · Saves 144 · GA 16</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Jacob Markstrom</h2>
+          <p>FLA · CGY @ FLA</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.044</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=64 starts</span></div>
+      <div class="gw-metrics"><div><b>88.96%</b><span>Raw SV%</span></div>
+      <div><b>88.99%</b><span>Regressed SV%</span></div>
+      <div><b>1.044</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1639 · Saves 1458 · GA 181</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=30 starts</span></div>
+      <div class="gw-metrics"><div><b>88.28%</b><span>Raw SV%</span></div>
+      <div><b>88.42%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 725 · Saves 640 · GA 85</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>90.00%</b><span>Raw SV%</span></div>
+      <div><b>89.91%</b><span>Regressed SV%</span></div>
+      <div><b>0.956</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 520 · Saves 468 · GA 52</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.09%</b><span>Raw SV%</span></div>
+      <div><b>88.32%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 487 · Saves 429 · GA 58</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.96%</b><span>Raw SV%</span></div>
+      <div><b>89.82%</b><span>Regressed SV%</span></div>
+      <div><b>0.965</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 269 · Saves 242 · GA 27</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>87.07%</b><span>Raw SV%</span></div>
+      <div><b>87.79%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 232 · Saves 202 · GA 30</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>92.21%</b><span>Raw SV%</span></div>
+      <div><b>91.12%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 154 · Saves 142 · GA 12</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>88.60%</b><span>Raw SV%</span></div>
+      <div><b>89.00%</b><span>Regressed SV%</span></div>
+      <div><b>1.043</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 114 · Saves 101 · GA 13</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Tristan Jarry</h2>
+          <p>EDM · UTA @ EDM</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.031</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=42 starts</span></div>
+      <div class="gw-metrics"><div><b>89.09%</b><span>Raw SV%</span></div>
+      <div><b>89.12%</b><span>Regressed SV%</span></div>
+      <div><b>1.031</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1146 · Saves 1021 · GA 125</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=16 starts</span></div>
+      <div class="gw-metrics"><div><b>87.61%</b><span>Raw SV%</span></div>
+      <div><b>87.95%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 444 · Saves 389 · GA 55</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.18%</b><span>Raw SV%</span></div>
+      <div><b>88.38%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 533 · Saves 470 · GA 63</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=16 starts</span></div>
+      <div class="gw-metrics"><div><b>87.61%</b><span>Raw SV%</span></div>
+      <div><b>87.95%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 444 · Saves 389 · GA 55</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>91.64%</b><span>Raw SV%</span></div>
+      <div><b>91.07%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 287 · Saves 263 · GA 24</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>87.46%</b><span>Raw SV%</span></div>
+      <div><b>87.98%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 279 · Saves 244 · GA 35</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>92.16%</b><span>Raw SV%</span></div>
+      <div><b>91.09%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 153 · Saves 141 · GA 12</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.41%</b><span>Raw SV%</span></div>
+      <div><b>90.02%</b><span>Regressed SV%</span></div>
+      <div><b>0.946</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 146 · Saves 132 · GA 14</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 1
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Karel Vejmelka</h2>
+          <p>UTA · UTA @ EDM</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.003</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=82 starts</span></div>
+      <div class="gw-metrics"><div><b>89.32%</b><span>Raw SV%</span></div>
+      <div><b>89.32%</b><span>Regressed SV%</span></div>
+      <div><b>1.012</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 2097 · Saves 1873 · GA 224</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=39 starts</span></div>
+      <div class="gw-metrics"><div><b>89.06%</b><span>Raw SV%</span></div>
+      <div><b>89.10%</b><span>Regressed SV%</span></div>
+      <div><b>1.034</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 978 · Saves 871 · GA 107</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.27%</b><span>Raw SV%</span></div>
+      <div><b>88.47%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 503 · Saves 444 · GA 59</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.39%</b><span>Raw SV%</span></div>
+      <div><b>88.57%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 517 · Saves 457 · GA 60</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>90.98%</b><span>Raw SV%</span></div>
+      <div><b>90.56%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 266 · Saves 242 · GA 24</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>87.23%</b><span>Raw SV%</span></div>
+      <div><b>87.90%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 235 · Saves 205 · GA 30</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>93.94%</b><span>Raw SV%</span></div>
+      <div><b>92.01%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 132 · Saves 124 · GA 8</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.80%</b><span>Raw SV%</span></div>
+      <div><b>88.54%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 123 · Saves 108 · GA 15</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Dennis Hildeby</h2>
+          <p>TBL · TBL @ TOR</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.008</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=23 starts</span></div>
+      <div class="gw-metrics"><div><b>89.36%</b><span>Raw SV%</span></div>
+      <div><b>89.37%</b><span>Regressed SV%</span></div>
+      <div><b>1.008</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 686 · Saves 613 · GA 73</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=12 starts</span></div>
+      <div class="gw-metrics"><div><b>89.68%</b><span>Raw SV%</span></div>
+      <div><b>89.63%</b><span>Regressed SV%</span></div>
+      <div><b>0.983</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 349 · Saves 313 · GA 36</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.07%</b><span>Raw SV%</span></div>
+      <div><b>89.12%</b><span>Regressed SV%</span></div>
+      <div><b>1.031</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 567 · Saves 505 · GA 62</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=12 starts</span></div>
+      <div class="gw-metrics"><div><b>89.68%</b><span>Raw SV%</span></div>
+      <div><b>89.63%</b><span>Regressed SV%</span></div>
+      <div><b>0.983</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 349 · Saves 313 · GA 36</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.08%</b><span>Raw SV%</span></div>
+      <div><b>88.46%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 260 · Saves 229 · GA 31</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.47%</b><span>Raw SV%</span></div>
+      <div><b>89.47%</b><span>Regressed SV%</span></div>
+      <div><b>0.998</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 285 · Saves 255 · GA 30</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>86.18%</b><span>Raw SV%</span></div>
+      <div><b>87.65%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 123 · Saves 106 · GA 17</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.30%</b><span>Raw SV%</span></div>
+      <div><b>89.94%</b><span>Regressed SV%</span></div>
+      <div><b>0.954</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 134 · Saves 121 · GA 13</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Anthony Stolarz</h2>
+          <p>TOR · TBL @ TOR</p></div><div class="gw-status gw-projected">PROJECTED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.964</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=43 starts</span></div>
+      <div class="gw-metrics"><div><b>89.86%</b><span>Raw SV%</span></div>
+      <div><b>89.83%</b><span>Regressed SV%</span></div>
+      <div><b>0.964</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1223 · Saves 1099 · GA 124</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=22 starts</span></div>
+      <div class="gw-metrics"><div><b>89.16%</b><span>Raw SV%</span></div>
+      <div><b>89.20%</b><span>Regressed SV%</span></div>
+      <div><b>1.024</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 581 · Saves 518 · GA 63</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>90.78%</b><span>Raw SV%</span></div>
+      <div><b>90.57%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 553 · Saves 502 · GA 51</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.16%</b><span>Raw SV%</span></div>
+      <div><b>89.21%</b><span>Regressed SV%</span></div>
+      <div><b>1.023</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 535 · Saves 477 · GA 58</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>91.55%</b><span>Raw SV%</span></div>
+      <div><b>91.02%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 296 · Saves 271 · GA 25</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.92%</b><span>Raw SV%</span></div>
+      <div><b>89.78%</b><span>Regressed SV%</span></div>
+      <div><b>0.968</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 248 · Saves 223 · GA 25</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.25%</b><span>Raw SV%</span></div>
+      <div><b>90.56%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 160 · Saves 146 · GA 14</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.78%</b><span>Raw SV%</span></div>
+      <div><b>90.23%</b><span>Regressed SV%</span></div>
+      <div><b>0.926</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 141 · Saves 128 · GA 13</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Joel Hofer</h2>
+          <p>STL · STL @ WSH</p></div><div class="gw-status gw-projected">PROJECTED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=69 starts</span></div>
+      <div class="gw-metrics"><div><b>91.22%</b><span>Raw SV%</span></div>
+      <div><b>91.14%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1971 · Saves 1798 · GA 173</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=33 starts</span></div>
+      <div class="gw-metrics"><div><b>90.98%</b><span>Raw SV%</span></div>
+      <div><b>90.83%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 920 · Saves 837 · GA 83</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>91.72%</b><span>Raw SV%</span></div>
+      <div><b>91.40%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 604 · Saves 554 · GA 50</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>91.22%</b><span>Raw SV%</span></div>
+      <div><b>90.95%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 558 · Saves 509 · GA 49</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>91.00%</b><span>Raw SV%</span></div>
+      <div><b>90.61%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 300 · Saves 273 · GA 27</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>90.40%</b><span>Raw SV%</span></div>
+      <div><b>90.16%</b><span>Regressed SV%</span></div>
+      <div><b>0.933</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 302 · Saves 273 · GA 29</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.91%</b><span>Raw SV%</span></div>
+      <div><b>90.36%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 165 · Saves 150 · GA 15</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>89.26%</b><span>Raw SV%</span></div>
+      <div><b>89.34%</b><span>Regressed SV%</span></div>
+      <div><b>1.011</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 149 · Saves 133 · GA 16</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 1
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Logan Thompson</h2>
+          <p>WSH · STL @ WSH</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=82 starts</span></div>
+      <div class="gw-metrics"><div><b>90.57%</b><span>Raw SV%</span></div>
+      <div><b>90.52%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 2174 · Saves 1969 · GA 205</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=47 starts</span></div>
+      <div class="gw-metrics"><div><b>90.80%</b><span>Raw SV%</span></div>
+      <div><b>90.69%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1206 · Saves 1095 · GA 111</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.53%</b><span>Raw SV%</span></div>
+      <div><b>88.69%</b><span>Regressed SV%</span></div>
+      <div><b>1.072</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 462 · Saves 409 · GA 53</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.90%</b><span>Raw SV%</span></div>
+      <div><b>89.83%</b><span>Regressed SV%</span></div>
+      <div><b>0.964</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 505 · Saves 454 · GA 51</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>90.87%</b><span>Raw SV%</span></div>
+      <div><b>90.44%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 230 · Saves 209 · GA 21</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>86.70%</b><span>Raw SV%</span></div>
+      <div><b>87.56%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 218 · Saves 189 · GA 29</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.09%</b><span>Raw SV%</span></div>
+      <div><b>90.27%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 101 · Saves 92 · GA 9</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>88.12%</b><span>Raw SV%</span></div>
+      <div><b>88.78%</b><span>Regressed SV%</span></div>
+      <div><b>1.063</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 101 · Saves 89 · GA 12</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Jet Greaves</h2>
+          <p>CBJ · LAK @ CBJ</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=69 starts</span></div>
+      <div class="gw-metrics"><div><b>90.33%</b><span>Raw SV%</span></div>
+      <div><b>90.29%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1945 · Saves 1757 · GA 188</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=40 starts</span></div>
+      <div class="gw-metrics"><div><b>89.88%</b><span>Raw SV%</span></div>
+      <div><b>89.85%</b><span>Regressed SV%</span></div>
+      <div><b>0.962</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1117 · Saves 1004 · GA 113</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.68%</b><span>Raw SV%</span></div>
+      <div><b>88.80%</b><span>Regressed SV%</span></div>
+      <div><b>1.062</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 530 · Saves 470 · GA 60</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.68%</b><span>Raw SV%</span></div>
+      <div><b>88.80%</b><span>Regressed SV%</span></div>
+      <div><b>1.062</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 530 · Saves 470 · GA 60</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.36%</b><span>Raw SV%</span></div>
+      <div><b>89.39%</b><span>Regressed SV%</span></div>
+      <div><b>1.006</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 282 · Saves 252 · GA 30</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>87.50%</b><span>Raw SV%</span></div>
+      <div><b>88.06%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 248 · Saves 217 · GA 31</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>91.25%</b><span>Raw SV%</span></div>
+      <div><b>90.56%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 160 · Saves 146 · GA 14</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>85.83%</b><span>Raw SV%</span></div>
+      <div><b>87.48%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 120 · Saves 103 · GA 17</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Anton Forsberg</h2>
+          <p>LAK · LAK @ CBJ</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=42 starts</span></div>
+      <div class="gw-metrics"><div><b>90.70%</b><span>Raw SV%</span></div>
+      <div><b>90.60%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1172 · Saves 1063 · GA 109</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=21 starts</span></div>
+      <div class="gw-metrics"><div><b>89.60%</b><span>Raw SV%</span></div>
+      <div><b>89.58%</b><span>Regressed SV%</span></div>
+      <div><b>0.988</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 577 · Saves 517 · GA 60</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>90.81%</b><span>Raw SV%</span></div>
+      <div><b>90.60%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 555 · Saves 504 · GA 51</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.85%</b><span>Raw SV%</span></div>
+      <div><b>89.79%</b><span>Regressed SV%</span></div>
+      <div><b>0.968</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 542 · Saves 487 · GA 55</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>91.07%</b><span>Raw SV%</span></div>
+      <div><b>90.65%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 280 · Saves 255 · GA 25</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>87.50%</b><span>Raw SV%</span></div>
+      <div><b>88.02%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 272 · Saves 238 · GA 34</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.14%</b><span>Raw SV%</span></div>
+      <div><b>89.86%</b><span>Regressed SV%</span></div>
+      <div><b>0.962</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 142 · Saves 128 · GA 14</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.90%</b><span>Raw SV%</span></div>
+      <div><b>88.59%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 124 · Saves 109 · GA 15</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 3
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Jesper Wallstedt</h2>
+          <p>MIN · MTL @ MIN</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=62 starts</span></div>
+      <div class="gw-metrics"><div><b>91.37%</b><span>Raw SV%</span></div>
+      <div><b>91.27%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1762 · Saves 1610 · GA 152</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=28 starts</span></div>
+      <div class="gw-metrics"><div><b>90.46%</b><span>Raw SV%</span></div>
+      <div><b>90.35%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 797 · Saves 721 · GA 76</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>90.98%</b><span>Raw SV%</span></div>
+      <div><b>90.73%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 510 · Saves 464 · GA 46</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.04%</b><span>Raw SV%</span></div>
+      <div><b>89.11%</b><span>Regressed SV%</span></div>
+      <div><b>1.033</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 511 · Saves 455 · GA 56</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.21%</b><span>Raw SV%</span></div>
+      <div><b>88.57%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 246 · Saves 217 · GA 29</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.24%</b><span>Raw SV%</span></div>
+      <div><b>88.60%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 238 · Saves 210 · GA 28</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.07%</b><span>Raw SV%</span></div>
+      <div><b>88.17%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 116 · Saves 101 · GA 15</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.39%</b><span>Raw SV%</span></div>
+      <div><b>88.33%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 119 · Saves 104 · GA 15</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 1
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Jacob Fowler</h2>
+          <p>MTL · MTL @ MIN</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=38 starts</span></div>
+      <div class="gw-metrics"><div><b>90.75%</b><span>Raw SV%</span></div>
+      <div><b>90.63%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1027 · Saves 932 · GA 95</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=19 starts</span></div>
+      <div class="gw-metrics"><div><b>92.18%</b><span>Raw SV%</span></div>
+      <div><b>91.76%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 550 · Saves 507 · GA 43</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>90.91%</b><span>Raw SV%</span></div>
+      <div><b>90.69%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 561 · Saves 510 · GA 51</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=19 starts</span></div>
+      <div class="gw-metrics"><div><b>92.18%</b><span>Raw SV%</span></div>
+      <div><b>91.76%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 550 · Saves 507 · GA 43</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.46%</b><span>Raw SV%</span></div>
+      <div><b>88.74%</b><span>Regressed SV%</span></div>
+      <div><b>1.068</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 260 · Saves 230 · GA 30</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>93.81%</b><span>Raw SV%</span></div>
+      <div><b>92.74%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 307 · Saves 288 · GA 19</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>88.79%</b><span>Raw SV%</span></div>
+      <div><b>89.10%</b><span>Regressed SV%</span></div>
+      <div><b>1.034</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 116 · Saves 103 · GA 13</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.34%</b><span>Raw SV%</span></div>
+      <div><b>89.98%</b><span>Regressed SV%</span></div>
+      <div><b>0.950</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 145 · Saves 131 · GA 14</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 3
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Jake Oettinger</h2>
+          <p>DAL · DAL @ WPG</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>0.934</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=79 starts</span></div>
+      <div class="gw-metrics"><div><b>90.18%</b><span>Raw SV%</span></div>
+      <div><b>90.14%</b><span>Regressed SV%</span></div>
+      <div><b>0.934</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1955 · Saves 1763 · GA 192</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=32 starts</span></div>
+      <div class="gw-metrics"><div><b>89.95%</b><span>Raw SV%</span></div>
+      <div><b>89.89%</b><span>Regressed SV%</span></div>
+      <div><b>0.958</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 796 · Saves 716 · GA 80</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.92%</b><span>Raw SV%</span></div>
+      <div><b>89.84%</b><span>Regressed SV%</span></div>
+      <div><b>0.964</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 476 · Saves 428 · GA 48</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.53%</b><span>Raw SV%</span></div>
+      <div><b>89.52%</b><span>Regressed SV%</span></div>
+      <div><b>0.994</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 449 · Saves 402 · GA 47</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>91.44%</b><span>Raw SV%</span></div>
+      <div><b>90.88%</b><span>Regressed SV%</span></div>
+      <div><b>0.925 <span class='gw-cap'>LOW CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 257 · Saves 235 · GA 22</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>89.64%</b><span>Raw SV%</span></div>
+      <div><b>89.58%</b><span>Regressed SV%</span></div>
+      <div><b>0.988</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 222 · Saves 199 · GA 23</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>89.32%</b><span>Raw SV%</span></div>
+      <div><b>89.39%</b><span>Regressed SV%</span></div>
+      <div><b>1.006</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 103 · Saves 92 · GA 11</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>86.36%</b><span>Raw SV%</span></div>
+      <div><b>87.83%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 110 · Saves 95 · GA 15</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Stuart Skinner</h2>
+          <p>WPG · DAL @ WPG</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.050</b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=73 starts</span></div>
+      <div class="gw-metrics"><div><b>88.89%</b><span>Raw SV%</span></div>
+      <div><b>88.92%</b><span>Regressed SV%</span></div>
+      <div><b>1.050</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1891 · Saves 1681 · GA 210</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=30 starts</span></div>
+      <div class="gw-metrics"><div><b>88.48%</b><span>Raw SV%</span></div>
+      <div><b>88.60%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 738 · Saves 653 · GA 85</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>88.55%</b><span>Raw SV%</span></div>
+      <div><b>88.69%</b><span>Regressed SV%</span></div>
+      <div><b>1.072</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 524 · Saves 464 · GA 60</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.47%</b><span>Raw SV%</span></div>
+      <div><b>89.47%</b><span>Regressed SV%</span></div>
+      <div><b>0.998</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 513 · Saves 459 · GA 54</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>90.04%</b><span>Raw SV%</span></div>
+      <div><b>89.88%</b><span>Regressed SV%</span></div>
+      <div><b>0.959</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 281 · Saves 253 · GA 28</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>90.15%</b><span>Raw SV%</span></div>
+      <div><b>89.96%</b><span>Regressed SV%</span></div>
+      <div><b>0.952</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 264 · Saves 238 · GA 26</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>90.34%</b><span>Raw SV%</span></div>
+      <div><b>89.98%</b><span>Regressed SV%</span></div>
+      <div><b>0.950</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 145 · Saves 131 · GA 14</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>89.39%</b><span>Raw SV%</span></div>
+      <div><b>89.42%</b><span>Regressed SV%</span></div>
+      <div><b>1.003</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 132 · Saves 118 · GA 14</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 3
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Yaroslav Askarov</h2>
+          <p>SJS · SJS @ VAN</p></div><div class="gw-status gw-confirmed">CONFIRMED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=72 starts</span></div>
+      <div class="gw-metrics"><div><b>88.52%</b><span>Raw SV%</span></div>
+      <div><b>88.57%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 2065 · Saves 1828 · GA 237</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=35 starts</span></div>
+      <div class="gw-metrics"><div><b>87.54%</b><span>Raw SV%</span></div>
+      <div><b>87.71%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 995 · Saves 871 · GA 124</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>89.86%</b><span>Raw SV%</span></div>
+      <div><b>89.81%</b><span>Regressed SV%</span></div>
+      <div><b>0.966</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 592 · Saves 532 · GA 60</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>86.58%</b><span>Raw SV%</span></div>
+      <div><b>87.02%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 559 · Saves 484 · GA 75</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>88.81%</b><span>Raw SV%</span></div>
+      <div><b>88.98%</b><span>Regressed SV%</span></div>
+      <div><b>1.045</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 277 · Saves 246 · GA 31</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>87.97%</b><span>Raw SV%</span></div>
+      <div><b>88.33%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 316 · Saves 278 · GA 38</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>87.02%</b><span>Raw SV%</span></div>
+      <div><b>88.07%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 131 · Saves 114 · GA 17</div></div><div class="gw-sub"><div class="gw-subhead">A <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>88.46%</b><span>Raw SV%</span></div>
+      <div><b>88.85%</b><span>Regressed SV%</span></div>
+      <div><b>1.057</b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 156 · Saves 138 · GA 18</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section><section class="gw-card"><div class="gw-head"><div><h2>Leevi Merilainen</h2>
+          <p>VAN · SJS @ VAN</p></div><div class="gw-status gw-projected">PROJECTED</div></div>
+          <div class="gw-grid"><div class="gw-col gw-prod"><h3>PROD</h3><div class="gw-prodmetric">
+          <b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Persisted Opp. Goal Mult.</span></div>
+          <p>FROZEN_STAGE2_SIGNAL</p><p class="gw-muted">Canonical production component; not recalculated here.</p></div><div class='gw-col'><h3>L82</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=42 starts</span></div>
+      <div class="gw-metrics"><div><b>86.82%</b><span>Raw SV%</span></div>
+      <div><b>87.04%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 1108 · Saves 962 · GA 146</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=22 starts</span></div>
+      <div class="gw-metrics"><div><b>86.48%</b><span>Raw SV%</span></div>
+      <div><b>86.95%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 525 · Saves 454 · GA 71</div></div></div><div class='gw-col'><h3>L20</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>86.56%</b><span>Raw SV%</span></div>
+      <div><b>86.99%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 573 · Saves 496 · GA 77</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=20 starts</span></div>
+      <div class="gw-metrics"><div><b>85.62%</b><span>Raw SV%</span></div>
+      <div><b>86.30%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 466 · Saves 399 · GA 67</div></div></div><div class='gw-col'><h3>L10</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>86.38%</b><span>Raw SV%</span></div>
+      <div><b>87.19%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 279 · Saves 241 · GA 38</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=10 starts</span></div>
+      <div class="gw-metrics"><div><b>86.06%</b><span>Raw SV%</span></div>
+      <div><b>87.02%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 251 · Saves 216 · GA 35</div></div></div><div class='gw-col'><h3>L5</h3><div class="gw-sub"><div class="gw-subhead">ALL <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>84.17%</b><span>Raw SV%</span></div>
+      <div><b>86.57%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 120 · Saves 101 · GA 19</div></div><div class="gw-sub"><div class="gw-subhead">H <span>n=5 starts</span></div>
+      <div class="gw-metrics"><div><b>81.31%</b><span>Raw SV%</span></div>
+      <div><b>85.24%</b><span>Regressed SV%</span></div>
+      <div><b>1.075 <span class='gw-cap'>HIGH CAP</span></b><span>Opp. Goal Mult.</span></div></div>
+      <div class="gw-inputs">Historical inputs: SA 107 · Saves 87 · GA 20</div></div></div></div>
+          <div class="gw-source">Starter source: DFO_STARTING_GOALIES · Evidence: 2
+          · Window model: nhl-v2-goalie-quality-window-v1 · alpha=100 · cap 0.925–1.075</div></section></main></body></html>
