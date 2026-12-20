@@ -76,10 +76,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from the earlier morning pregame checkpoint. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020567","market_type":"MONEYLINE","side":"BOS","line":null,"american_odds":183,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"MONEYLINE","side":"NJD","line":null,"american_odds":-210,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"PUCKLINE","side":"NJD","line":-1.5,"american_odds":122,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"PUCKLINE","side":"BOS","line":1.5,"american_odds":-142,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"TOTAL","side":"OVER","line":6.5,"american_odds":-112,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"TOTAL","side":"UNDER","line":6.5,"american_odds":-104,"run_type":"morning","exact_checkpoint":0}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020567","market_type":"MONEYLINE","side":"BOS","line":null,"american_odds":183,"market_implied_probability":0.35335689045936397,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"MONEYLINE","side":"NJD","line":null,"american_odds":-210,"market_implied_probability":0.6774193548387096,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"PUCKLINE","side":"NJD","line":-1.5,"american_odds":122,"market_implied_probability":0.4504504504504505,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"PUCKLINE","side":"BOS","line":1.5,"american_odds":-142,"market_implied_probability":0.5867768595041323,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"TOTAL","side":"OVER","line":6.5,"american_odds":-112,"market_implied_probability":0.5283018867924528,"run_type":"morning","exact_checkpoint":0},{"game_id":"2026020567","market_type":"TOTAL","side":"UNDER","line":6.5,"american_odds":-104,"market_implied_probability":0.5098039215686274,"run_type":"morning","exact_checkpoint":0}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -121,10 +124,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from the earlier midday pregame checkpoint. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020568","market_type":"MONEYLINE","side":"CGY","line":null,"american_odds":223,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"MONEYLINE","side":"FLA","line":null,"american_odds":-258,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"PUCKLINE","side":"FLA","line":-1.5,"american_odds":-102,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"PUCKLINE","side":"CGY","line":1.5,"american_odds":-118,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-115,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-101,"run_type":"midday","exact_checkpoint":0}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020568","market_type":"MONEYLINE","side":"CGY","line":null,"american_odds":223,"market_implied_probability":0.30959752321981426,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"MONEYLINE","side":"FLA","line":null,"american_odds":-258,"market_implied_probability":0.7206703910614525,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"PUCKLINE","side":"FLA","line":-1.5,"american_odds":-102,"market_implied_probability":0.504950495049505,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"PUCKLINE","side":"CGY","line":1.5,"american_odds":-118,"market_implied_probability":0.5412844036697247,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-115,"market_implied_probability":0.5348837209302326,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020568","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-101,"market_implied_probability":0.5024875621890548,"run_type":"midday","exact_checkpoint":0}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -166,10 +172,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from the earlier midday pregame checkpoint. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020569","market_type":"MONEYLINE","side":"EDM","line":null,"american_odds":-115,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"MONEYLINE","side":"UTA","line":null,"american_odds":101,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"PUCKLINE","side":"EDM","line":-1.5,"american_odds":207,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"PUCKLINE","side":"UTA","line":1.5,"american_odds":-250,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-116,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":100,"run_type":"midday","exact_checkpoint":0}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020569","market_type":"MONEYLINE","side":"EDM","line":null,"american_odds":-115,"market_implied_probability":0.5348837209302326,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"MONEYLINE","side":"UTA","line":null,"american_odds":101,"market_implied_probability":0.49751243781094534,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"PUCKLINE","side":"EDM","line":-1.5,"american_odds":207,"market_implied_probability":0.32573289902280134,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"PUCKLINE","side":"UTA","line":1.5,"american_odds":-250,"market_implied_probability":0.7142857142857143,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-116,"market_implied_probability":0.5370370370370371,"run_type":"midday","exact_checkpoint":0},{"game_id":"2026020569","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":100,"market_implied_probability":0.5,"run_type":"midday","exact_checkpoint":0}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -211,10 +220,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from this run. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020570","market_type":"MONEYLINE","side":"TBL","line":null,"american_odds":-136,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"MONEYLINE","side":"TOR","line":null,"american_odds":120,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"PUCKLINE","side":"TBL","line":-1.5,"american_odds":185,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"PUCKLINE","side":"TOR","line":1.5,"american_odds":-218,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-113,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-103,"run_type":"pregame","exact_checkpoint":1}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020570","market_type":"MONEYLINE","side":"TBL","line":null,"american_odds":-136,"market_implied_probability":0.576271186440678,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"MONEYLINE","side":"TOR","line":null,"american_odds":120,"market_implied_probability":0.45454545454545453,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"PUCKLINE","side":"TBL","line":-1.5,"american_odds":185,"market_implied_probability":0.3508771929824561,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"PUCKLINE","side":"TOR","line":1.5,"american_odds":-218,"market_implied_probability":0.6855345911949686,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-113,"market_implied_probability":0.5305164319248826,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020570","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-103,"market_implied_probability":0.5073891625615764,"run_type":"pregame","exact_checkpoint":1}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -256,10 +268,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from this run. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020571","market_type":"MONEYLINE","side":"STL","line":null,"american_odds":151,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"MONEYLINE","side":"WSH","line":null,"american_odds":-172,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"PUCKLINE","side":"WSH","line":-1.5,"american_odds":145,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"PUCKLINE","side":"STL","line":1.5,"american_odds":-165,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"TOTAL","side":"OVER","line":6.5,"american_odds":107,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"TOTAL","side":"UNDER","line":6.5,"american_odds":-123,"run_type":"pregame","exact_checkpoint":1}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020571","market_type":"MONEYLINE","side":"STL","line":null,"american_odds":151,"market_implied_probability":0.39840637450199207,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"MONEYLINE","side":"WSH","line":null,"american_odds":-172,"market_implied_probability":0.6323529411764706,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"PUCKLINE","side":"WSH","line":-1.5,"american_odds":145,"market_implied_probability":0.4081632653061224,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"PUCKLINE","side":"STL","line":1.5,"american_odds":-165,"market_implied_probability":0.6226415094339623,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"TOTAL","side":"OVER","line":6.5,"american_odds":107,"market_implied_probability":0.48309178743961345,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020571","market_type":"TOTAL","side":"UNDER","line":6.5,"american_odds":-123,"market_implied_probability":0.5515695067264574,"run_type":"pregame","exact_checkpoint":1}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -301,10 +316,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from this run. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020572","market_type":"MONEYLINE","side":"CBJ","line":null,"american_odds":-101,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"MONEYLINE","side":"LAK","line":null,"american_odds":-113,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"PUCKLINE","side":"CBJ","line":-1.5,"american_odds":230,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"PUCKLINE","side":"LAK","line":1.5,"american_odds":-280,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-101,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-115,"run_type":"pregame","exact_checkpoint":1}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020572","market_type":"MONEYLINE","side":"CBJ","line":null,"american_odds":-101,"market_implied_probability":0.5024875621890548,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"MONEYLINE","side":"LAK","line":null,"american_odds":-113,"market_implied_probability":0.5305164319248826,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"PUCKLINE","side":"CBJ","line":-1.5,"american_odds":230,"market_implied_probability":0.30303030303030304,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"PUCKLINE","side":"LAK","line":1.5,"american_odds":-280,"market_implied_probability":0.7368421052631579,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-101,"market_implied_probability":0.5024875621890548,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020572","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-115,"market_implied_probability":0.5348837209302326,"run_type":"pregame","exact_checkpoint":1}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -346,10 +364,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from this run. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020573","market_type":"MONEYLINE","side":"MIN","line":null,"american_odds":-160,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"MONEYLINE","side":"MTL","line":null,"american_odds":141,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"PUCKLINE","side":"MIN","line":-1.5,"american_odds":157,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"PUCKLINE","side":"MTL","line":1.5,"american_odds":-180,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-110,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-106,"run_type":"pregame","exact_checkpoint":1}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020573","market_type":"MONEYLINE","side":"MIN","line":null,"american_odds":-160,"market_implied_probability":0.6153846153846154,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"MONEYLINE","side":"MTL","line":null,"american_odds":141,"market_implied_probability":0.41493775933609955,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"PUCKLINE","side":"MIN","line":-1.5,"american_odds":157,"market_implied_probability":0.3891050583657587,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"PUCKLINE","side":"MTL","line":1.5,"american_odds":-180,"market_implied_probability":0.6428571428571428,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"TOTAL","side":"OVER","line":6.0,"american_odds":-110,"market_implied_probability":0.5238095238095238,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020573","market_type":"TOTAL","side":"UNDER","line":6.0,"american_odds":-106,"market_implied_probability":0.5145631067961165,"run_type":"pregame","exact_checkpoint":1}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -391,10 +412,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from this run. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020574","market_type":"MONEYLINE","side":"DAL","line":null,"american_odds":-147,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"MONEYLINE","side":"WPG","line":null,"american_odds":129,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"PUCKLINE","side":"DAL","line":-1.5,"american_odds":183,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"PUCKLINE","side":"WPG","line":1.5,"american_odds":-215,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"TOTAL","side":"OVER","line":5.5,"american_odds":-120,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"TOTAL","side":"UNDER","line":5.5,"american_odds":104,"run_type":"pregame","exact_checkpoint":1}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020574","market_type":"MONEYLINE","side":"DAL","line":null,"american_odds":-147,"market_implied_probability":0.5951417004048584,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"MONEYLINE","side":"WPG","line":null,"american_odds":129,"market_implied_probability":0.4366812227074236,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"PUCKLINE","side":"DAL","line":-1.5,"american_odds":183,"market_implied_probability":0.35335689045936397,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"PUCKLINE","side":"WPG","line":1.5,"american_odds":-215,"market_implied_probability":0.6825396825396826,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"TOTAL","side":"OVER","line":5.5,"american_odds":-120,"market_implied_probability":0.5454545454545454,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020574","market_type":"TOTAL","side":"UNDER","line":5.5,"american_odds":104,"market_implied_probability":0.49019607843137253,"run_type":"pregame","exact_checkpoint":1}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -436,10 +460,13 @@ Win probability uses the same score distribution as model moneyline. Scenarios l
 <tbody data-whatif-results aria-live="polite"></tbody></table></div>
 <h4>Model odds vs BetOnline</h4>
 <p class="muted">BetOnline prices are from this run. Model odds are fair American odds, excluding pushes.
-A model pick is the side above 50% model probability. A flip means that side changes at the same line.</p>
-<script type="application/json" data-whatif-quotes>[{"game_id":"2026020575","market_type":"MONEYLINE","side":"SJS","line":null,"american_odds":-162,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"MONEYLINE","side":"VAN","line":null,"american_odds":142,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"PUCKLINE","side":"SJS","line":-1.5,"american_odds":145,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"PUCKLINE","side":"VAN","line":1.5,"american_odds":-165,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"TOTAL","side":"OVER","line":6.5,"american_odds":-130,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"TOTAL","side":"UNDER","line":6.5,"american_odds":113,"run_type":"pregame","exact_checkpoint":1}]</script>
+A model pick is the side above 50% model probability. A flip means that side changes at the same line.
+QUAL requires at least 3% edge and 3% EV. Game markets use PASS and QUAL.</p>
+<script type="application/json" data-whatif-quotes>{"quotes":[{"game_id":"2026020575","market_type":"MONEYLINE","side":"SJS","line":null,"american_odds":-162,"market_implied_probability":0.6183206106870228,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"MONEYLINE","side":"VAN","line":null,"american_odds":142,"market_implied_probability":0.4132231404958678,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"PUCKLINE","side":"SJS","line":-1.5,"american_odds":145,"market_implied_probability":0.4081632653061224,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"PUCKLINE","side":"VAN","line":1.5,"american_odds":-165,"market_implied_probability":0.6226415094339623,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"TOTAL","side":"OVER","line":6.5,"american_odds":-130,"market_implied_probability":0.5652173913043479,"run_type":"pregame","exact_checkpoint":1},{"game_id":"2026020575","market_type":"TOTAL","side":"UNDER","line":6.5,"american_odds":113,"market_implied_probability":0.4694835680751174,"run_type":"pregame","exact_checkpoint":1}],"minEdge":0.03,"minEv":0.03}</script>
 <div class="tablewrap"><table><thead><tr><th>Market</th><th>Selection</th><th>BetOnline odds</th>
-<th>Baseline model odds</th><th>What-if model odds</th><th>Model pick</th></tr></thead>
+<th>Baseline model odds</th><th>Baseline edge</th><th>Baseline EV</th><th>Baseline status</th>
+<th>What-if model odds</th><th>What-if edge</th><th>What-if EV</th><th>What-if status</th>
+<th>Status change</th><th>Model pick</th></tr></thead>
 <tbody data-whatif-odds></tbody></table></div>
 <details><summary>Ice-time changes</summary><div class="tablewrap"><table><thead><tr>
 <th>Team</th><th>Skater</th><th>Baseline minutes</th><th>What-if minutes</th><th>Change</th>
@@ -456,7 +483,7 @@ A model pick is the side above 50% model probability. A flip means that side cha
   return values.map(value => value / total);
  }
 
- function marketProbability([away, home], market, side, line, homeTeam) {
+ function marketResult([away, home], market, side, line, homeTeam) {
   let wins = 0, losses = 0;
   const isHome = side === homeTeam;
   for (let h = 0; h < home.length; h++) {
@@ -472,7 +499,23 @@ A model pick is the side above 50% model probability. A flip means that side cha
     }
    }
   }
-  return wins + losses > 0 ? wins / (wins + losses) : null;
+  return {probability: wins + losses > 0 ? wins / (wins + losses) : null, wins, losses};
+ }
+
+ function priceMetrics(result, quote, thresholds) {
+  const book = quote.american_odds;
+  const implied = quote.market_implied_probability;
+  if (result.probability === null || !Number.isFinite(implied)) {
+   return {edge: null, ev: null, status: "—"};
+  }
+  const edge = result.probability - implied;
+  const winProfit = book > 0 ? book / 100 : 100 / -book;
+  const ev = result.wins * winProfit - result.losses;
+  return {edge, ev, status: edge >= thresholds.minEdge && ev >= thresholds.minEv ? "QUAL" : "PASS"};
+ }
+
+ function percent(value) {
+  return value === null ? "—" : delta(100 * value, 1) + "%";
  }
 
  function signedOdds(odds) {
@@ -600,21 +643,21 @@ A model pick is the side above 50% model probability. A flip means that side cha
   const results = panel.querySelector("[data-whatif-results]");
   const minutes = panel.querySelector("[data-whatif-minutes]");
   const odds = panel.querySelector("[data-whatif-odds]");
-  const quotes = odds ? JSON.parse(panel.querySelector("[data-whatif-quotes]").textContent) : [];
+  const pricing = odds ? JSON.parse(panel.querySelector("[data-whatif-quotes]").textContent) : {quotes: []};
   const baseline = teams.map(team => team.goals);
   const homeTeam = teams[1].team;
   const baseScore = baseline.map(poisson);
-  const baseHomeWin = marketProbability(baseScore, "MONEYLINE", homeTeam, null, homeTeam);
-  const pricedQuotes = quotes.map(quote => ({
-   quote,
-   before: marketProbability(baseScore, quote.market_type, quote.side, quote.line, homeTeam),
-  }));
+  const baseHomeWin = marketResult(baseScore, "MONEYLINE", homeTeam, null, homeTeam).probability;
+  const pricedQuotes = pricing.quotes.map(quote => {
+   const before = marketResult(baseScore, quote.market_type, quote.side, quote.line, homeTeam);
+   return {quote, before, baselinePrice: priceMetrics(before, quote, pricing)};
+  });
 
   function draw() {
    const scenarios = controls.map(control => control.read());
    const goals = scenarios.map((scenario, i) => scenario.goals * scenarios[1 - i].goalieRatio);
    const whatifScore = goals.map(poisson);
-   const newHomeWin = marketProbability(whatifScore, "MONEYLINE", homeTeam, null, homeTeam);
+   const newHomeWin = marketResult(whatifScore, "MONEYLINE", homeTeam, null, homeTeam).probability;
    results.replaceChildren();
    minutes.replaceChildren();
    const metrics = [
@@ -632,15 +675,21 @@ A model pick is the side above 50% model probability. A flip means that side cha
    if (odds) {
     odds.replaceChildren();
     const marketLabels = {MONEYLINE: "Moneyline", PUCKLINE: "Puck line", TOTAL: "Total"};
-    for (const {quote, before} of pricedQuotes) {
+    for (const {quote, before, baselinePrice} of pricedQuotes) {
      const {market_type: market, side, line, american_odds: book} = quote;
-     const after = marketProbability(whatifScore, market, side, line, homeTeam);
+     const after = marketResult(whatifScore, market, side, line, homeTeam);
+     const scenarioPrice = priceMetrics(after, quote, pricing);
      const selection = side + (market === "MONEYLINE" ? "" :
       " " + (market === "PUCKLINE" && line > 0 ? "+" : "") + line);
-     const change = pickChange(before, after);
+     const change = pickChange(before.probability, after.probability);
+     const statusChange = baselinePrice.status === scenarioPrice.status ? "—" :
+      baselinePrice.status + " → " + scenarioPrice.status;
      const row = addRow(odds, [marketLabels[market], selection, signedOdds(book),
-      modelOdds(before), modelOdds(after), change]);
-     if (change.startsWith("Flip")) row.cells[5].classList.add("warn");
+      modelOdds(before.probability), percent(baselinePrice.edge), percent(baselinePrice.ev), baselinePrice.status,
+      modelOdds(after.probability), percent(scenarioPrice.edge), percent(scenarioPrice.ev), scenarioPrice.status,
+      statusChange, change]);
+     if (statusChange !== "—") row.cells[11].classList.add(scenarioPrice.status === "QUAL" ? "ok" : "warn");
+     if (change.startsWith("Flip")) row.cells[12].classList.add("warn");
     }
    }
    const changes = scenarios.flatMap(scenario => scenario.changes);
